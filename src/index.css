@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --rustify-bg: #0f1115;
+  --rustify-surface: #171a21;
+  --rustify-border: #262b36;
+  --rustify-text: #f3f4f6;
+  --rustify-muted: #9ca3af;
+  --rustify-accent: #f97316;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: var(--rustify-bg);
+  color: var(--rustify-text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Rustify Polish: scrollbar tối & sắc nét */
+html, body, #root {
+  background-color: #0f1115;
+  color: #f3f4f6;
+  -webkit-font-smoothing: antialiased;
+}
+::selection {
+  background: rgba(249, 115, 22, 0.35);
+  color: #ffffff;
+}
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b313e;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f97316;
+}

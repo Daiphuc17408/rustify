@@ -1,0 +1,14 @@
+[package]
+name = "rustify-db"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+rustify-core.workspace = true
+rusqlite.workspace = true
+lofty.workspace = true
+blake3.workspace = true
+walkdir.workspace = true
+serde.workspace = true
+thiserror.workspace = true

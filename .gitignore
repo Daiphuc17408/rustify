@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+src-tauri/target/
+*.deb
+*.AppImage
+*.zip
+*.db
+*.db-wal
+*.db-shm
+.env*
+.DS_Store

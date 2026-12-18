@@ -1,0 +1,13 @@
+[package]
+name = "rustify-audio"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+rustify-core.workspace = true
+serde.workspace = true
+symphonia.workspace = true
+cpal.workspace = true
+ringbuf.workspace = true
+thiserror.workspace = true
